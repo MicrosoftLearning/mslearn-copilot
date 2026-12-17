@@ -1,7 +1,7 @@
 ---
 lab:
   title: Explore Microsoft Copilot
-  description: "In this exercise, you'll harness the power of Copilot to explore a new business idea: starting a corporate cleaning company using the web versions of Microsoft 365 applications."
+  description: "In this exercise, you use Copilot in the web versions of Microsoft 365 apps to explore a new business idea: starting a corporate cleaning company."
   duration: 40 minutes
   level: 100
   islab: true
@@ -13,21 +13,17 @@ lab:
 
 # Explore Microsoft Copilot
 
-Welcome to the exciting world of Microsoft Copilot using the web-based Microsoft 365 applications!
+In this exercise, you use Copilot in the web versions of Microsoft 365 apps to explore a new business idea: starting a corporate cleaning company.
 
-In this exercise, you'll harness the power of Copilot to explore a new business idea: starting a corporate cleaning company using the web versions of Microsoft 365 applications.
+You research the market, develop a business plan, and create materials to present the idea to investors: a document, a workbook with financial projections, a presentation, and an email. By the end of the exercise, you'll have a set of draft materials that you can review and refine.
 
-Imagine this: you're about to launch a top-notch cleaning service that will revolutionize office spaces everywhere. With Microsoft Copilot by your side in the web applications, you'll research market trends and develop a solid business plan. But that's not all! You'll also create compelling documents, eye-catching presentations, and persuasive emails to help get your idea off the ground and attract investors.
-
-Get ready to unleash your creativity and business acumen as you navigate through this engaging and interactive lab using Microsoft Copilot on the web. By the end of this exercise, you'll have a comprehensive set of materials that will set you on the path to entrepreneurial success. Let's get started and make your corporate cleaning company a reality!
-
-> **Important**: This exercise provides prompts that you can use to work with Copilot in the web versions of Microsoft 365 apps. You should use these as a *starting point* for your exploration of Copilot. You are encouraged to modify these prompts and add prompts of your own to engage in an iterative dialog with Copilot and refine the results it produces. You may not end with exactly the output that is described in the exercise instructions, but that's OK - the point is to experiment with Copilot.
+> **Important**: This exercise provides prompts that you can use to work with Copilot in the web versions of Microsoft 365 apps. You should use these as a *starting point* for your exploration of Copilot. You are encouraged to modify these prompts and add prompts of your own to engage in an iterative dialog with Copilot and refine the results it produces. You may not end with exactly the output that is described in the exercise instructions, and that's expected.
 
 This exercise should take approximately **40** minutes to complete.
 
 > **Note**: This exercise requires a **Microsoft 365 Copilot** license and uses the web versions of Microsoft 365 applications.
 
-## Getting Started with Microsoft 365 Web Apps
+## Get started with Microsoft 365 Web Apps
 
 Before beginning the lab exercises, you'll need to access Microsoft 365 through the web. Use one of these primary entry points:
 
@@ -43,7 +39,7 @@ You can also access individual applications directly using these links:
 
 ## Use Copilot to explore a document and research an idea
 
-To start your exploration of generative AI, let's use Copilot for Word on the web to examine an existing document and extract some insights from it.
+To start your exploration of generative AI, let's use Copilot in Word on the web to examine an existing document and extract some insights from it.
 
 1. In a web browser, open the document [Business Idea.docx](https://github.com/MicrosoftLearning/mslearn-copilot/raw/main/Allfiles/Business%20Idea.docx) at `https://github.com/MicrosoftLearning/mslearn-copilot/raw/main/Allfiles/Business%20Idea.docx`.
 
@@ -51,11 +47,11 @@ To start your exploration of generative AI, let's use Copilot for Word on the we
 
 1. Navigate to [OneDrive on the web](https://onedrive.cloud.microsoft/) at `https://onedrive.cloud.microsoft/` and select **+ Create or upload** > **Files upload**. Select the **Business Idea.docx** document from your **Downloads** folder, and then select **Open** to upload the document.
 
-1. Open the **Business Idea.docx** document in **Microsoft Word on the web**. You can open the document directly from your OneDrive by selecting the document (closing any welcome messages or notifications of new features) or by navigating to [Microsoft Word on the web](https://word.cloud.microsoft/) at `https://word.cloud.microsoft/`. Review the document, which describes some high-level ideas for a cleaning business in New York City. If the document opens in viewing mode, select **Editing** in the upper-right corner to switch to editing mode.
+1. Open the **Business Idea.docx** document in **Microsoft Word on the web**. You can open the document directly from your OneDrive by selecting the document (closing any welcome messages or notifications) or by navigating to [Microsoft Word on the web](https://word.cloud.microsoft/) at `https://word.cloud.microsoft/`. Review the document, which describes some high-level ideas for a cleaning business in New York City. If the document opens in viewing mode, switch to **Editing** mode.
 
    > **Tip**: You can close the **Navigation** pane if it is open to see more of the document.
 
-1. Find and select the **Copilot** icon on the bottom right of Word to open the **Copilot** pane, as shown here (your visual theme may vary):
+1. Select **Copilot** to open the **Copilot** pane. The following screenshot shows the **Copilot** button in Word (your visual theme might vary):
 
     ![Screenshot of the Copilot icon in Microsoft Word.](./Media/copilot-word-pane-revised.png)
 
@@ -67,7 +63,7 @@ To start your exploration of generative AI, let's use Copilot for Word on the we
     Summarize this document into 5 key points, and suggest next steps.
     ```
 
-1. Review the response from Copilot, which should summarize the main points in the document, as shown here:
+1. Review the response from Copilot, which should summarize the main points in the document, similar to the following example:
 
     ![Screenshot of the Copilot pane in Word with a response.](./Media/copilot-response-word.png)
 
@@ -89,7 +85,7 @@ To start your exploration of generative AI, let's use Copilot for Word on the we
 
     ![Screenshot of the response from Copilot in a table format.](./Media/copilot-rewrite-as-table-response.png)
 
-    > **Important**: The AI-generated response is based on information publicly on the Web. While it may be useful to help you understand the steps required to set up a business, it is not guaranteed to be 100% accurate and does not replace the need for professional advice!
+    > **Important**: The AI-generated response is based on information publicly on the web.  It can help you understand the steps to set up a business, but it might not be accurate, and it doesn't replace professional advice.
 
 1. When you're happy with the table that Copilot has generated, select **Done** to keep the changes.
 
@@ -111,7 +107,7 @@ Now that you've done some initial research, let's have Copilot help you develop 
     Write a business plan for "Contoso Cleaning" based on the information in /Business Idea.docx. Include an executive summary, market overview, and financial projections.
     ```
 
-    ![Screenshot of the Copilot drafting a business plan.](./Media/copilot-draft-business-plan-prompt.png)
+    ![Screenshot of Copilot drafting a business plan in Word.](./Media/copilot-draft-business-plan-prompt.png)
 
     > **Tip**: Type the prompt, and when you type `/` Copilot should enable you to browse the documents in your OneDrive, including Business Idea.docx. Alternatively, select **+** below the prompt box and choose the document from OneDrive. If Copilot does not suggest any documents, it may be because your OneDrive has not yet been fully indexed. In this case, modify the prompt to `Write a business plan for "Contoso Cleaning", a commercial cleaning business in New York. Include an executive summary, market overview, and financial projections.`.
 
@@ -119,7 +115,7 @@ Now that you've done some initial research, let's have Copilot help you develop 
 
     ![Screenshot of a Word document with a Copilot-generated business plan.](./Media/copilot-draft-business-plan-response.png)
 
-## Visualize financial projections in Copilot for Excel
+## Visualize financial projections with Copilot in Excel
 
 With a business plan in hand, let's take some of that data on financial projections and ask Copilot in Excel on the web to visualize that data for us, so we can include it in emails or presentations to investors.
 
@@ -139,7 +135,7 @@ With a business plan in hand, let's take some of that data on financial projecti
     1. Select a **cell** within your data.
     1. Select **Home** and choose **Format as Table** under Styles. 
     1. Choose a style for your table.
-    1. In the **Format As Table** dialog box, check **My table has headers** and select **OK**.
+    1. In the **Format As Table** dialog box, select **My table has headers** and select **OK**.
 1. With your sales projections formatted as a table, open the **Copilot** pane from the bottom right of Excel, confirm the drop-down above the Copilot prompt box is set to **Allow editing**, and then enter the following prompt:
 
     ```prompt
@@ -152,9 +148,9 @@ With a business plan in hand, let's take some of that data on financial projecti
 
     > **Tip**: If Copilot suggests a different format for the data, enter the follow-on prompt `Visualize the data as a line chart.`.
 
-1. Select the chart and then select the **Chart** tab to apply styles, change the chart type and other actions. If Copilot created more than one chart, you can repeat this for each one. At the end, you should have something that resembles this:
+1. Select the chart and then select the **Chart** tab to apply styles, change the chart type and more. If Copilot created more than one chart, you can repeat this for each one. At the end, you should have something that resembles this:
 
-    ![Screenshot of Copilot in Excel adding a PivotChart.](./Media/copilot-excel-chart-design.png)
+    ![Screenshot of a line chart of financial projections in Excel.](./Media/copilot-excel-chart-design.png)
 
 1. Close the Excel web tab. Your workbook is saved automatically.
 
@@ -162,11 +158,11 @@ With a business plan in hand, let's take some of that data on financial projecti
 
 With Copilot's help, you've created a draft of a business plan for the cleaning business idea and prepared some financial projections. Now you'll need an effective presentation to communicate the benefits of your business using PowerPoint on the web.
 
-1. Open [Microsoft PowerPoint for the web](https://powerpoint.cloud.microsoft/) at `https://powerpoint.cloud.microsoft/` and create a new **blank presentation**. If the **Designer** pane opens automatically, close it.
+1. Open [Microsoft PowerPoint on the web](https://powerpoint.cloud.microsoft/) at `https://powerpoint.cloud.microsoft/` and create a new **blank presentation**. If the **Designer** pane opens automatically, close it.
 
 1. Rename the presentation to **Cleaning Company.pptx** in the title bar.
 
-1. Select the **Copilot** icon in the bottom right of the PowerPoint, and make sure the drop-down above the Copilot prompt box is set to **Allow editing**. Select **Create presentation about topic**, then complete the prompt in the Copilot pane as follows:
+1. Select **Copilot** to open the **Copilot pane** and make sure the drop-down above the Copilot prompt box is set to **Allow editing**. Select **Create presentation about topic**, then complete the prompt in the Copilot pane as follows:
 
     ```prompt
     Create a presentation about a corporate cleaning service named "Contoso Cleaning" in New York City. The presentation should include the benefits of using a professional cleaning business.
@@ -184,7 +180,7 @@ With Copilot's help, you've created a draft of a business plan for the cleaning 
 
     ![Screenshot of PowerPoint presentation created by Copilot from a Word document.](./Media/generate-slides-copilot.png)
 
-1. Select the second-last slide in the presentation. Then, in the **Copilot** pane, enter the following prompt:
+1. Select the next-to-last slide in the presentation. Then, in the **Copilot** pane, enter the following prompt:
 
     ```prompt
     Add a slide about the benefits of an eco-friendly approach to cleaning.
@@ -198,17 +194,17 @@ With Copilot's help, you've created a draft of a business plan for the cleaning 
 
 You've created some collateral to help you get your business started. Now it's time to reach out to an investor seeking some startup funding using Outlook on the web.
 
-1. Open [Microsoft Outlook on the web](https://outlook.office.com/) at `https://outlook.office.com/`. Then, select the **Copilot** icon in the upper-right corner to open the **Copilot** pane.
+1. Open [Microsoft Outlook on the web](https://outlook.office.com/) at `https://outlook.office.com/`. Then, select **Copilot** to open the **Copilot** pane.
 
-1. In the left navigation, select **Calendar** and change the view to **Work week** if it isn't already selected. If you don't already have any scheduled events in your calendar for this week, you can add a couple so that Copilot has some information to work with.
+1. In the navigation pane, select **Calendar** and change the view to **Work week** if it isn't already selected. If you don't already have any scheduled events in your calendar for this week, you can add a couple so that Copilot has some information to work with.
 
 1. In the Copilot pane, enter the following prompt:
 
-    ```
+    ```prompt
     What events do I have scheduled this week?
     ```
 
-    Copilot should respond with a summary of your scheduled events for the week - helping you identify availability for a meeting with a bank manager to arrange startup funding.
+    Copilot should respond with a summary of your scheduled events for the week. Use it to identify availability for a meeting with a bank manager to arrange startup funding.
 
 1. Switch to the **Mail** page, create a new email, and fill in the **To** box with your own email address.
 
@@ -226,7 +222,7 @@ You've created some collateral to help you get your business started. Now it's t
 
     ![Screenshot of drafting an email with Copilot in Outlook.](./Media/copilot-draft-email-adjust-tone-outlook.png)
 
-1. You can send the email to yourself if you wish!
+1. Optionally, send the email to yourself.
 
 ## Challenge
 
@@ -239,8 +235,8 @@ Based on what you've learned in this exercise, try using Copilot in the web vers
 - Create a presentation using PowerPoint on the web that you can use to present your case, including data and visualizations to emphasize key elements of your pitch.
 - Compose an email using Outlook on the web to tell your coworkers about the meeting and provide some context for it.
 
-Be as inventive as you like, and explore how Copilot can help you by finding information, generating and refining text, creating images, and answering questions - all within the web-based Microsoft 365 environment.
+Be as inventive as you like, and explore how Copilot can help you find information, generate and refine text, create images, and answer questions in the web versions of Microsoft 365 apps.
 
 ## Conclusion
 
-In this exercise, you've used [Microsoft Copilot](https://www.microsoft.com/microsoft-365/enterprise/copilot-for-microsoft-365) in the web versions of Microsoft 365 applications to find information and generate content. Hopefully you've seen how using generative AI in a copilot can help with productivity and creativity, even when working entirely within web browsers. Microsoft 365 web apps enable you to bring the power of generative AI to your business data and processes while providing the flexibility to work from anywhere with internet access, ensuring a manageable, secure, cloud-based solution.
+In this exercise, you used [Microsoft Copilot](https://www.microsoft.com/microsoft-365/enterprise/copilot-for-microsoft-365) in the web versions of Microsoft 365 apps to find information and generate content. Copilot can help with productivity and creativity when you work entirely in a web browser, and the web apps let you apply generative AI to your business data and processes from anywhere with an internet connection.
